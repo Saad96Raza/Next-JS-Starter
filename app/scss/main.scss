@@ -1,0 +1,14 @@
+
+
+@use "variables";
+@use "mixins";
+@use "normalize";
+@use "resets";
+@use "fonts";
+@use "general";
+@use "blocks/blocks";
+
+// Tailwind 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
